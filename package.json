@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/wangbaiyuan131-code/test-repo/issues"
   },
-  "homepage": "https://github.com/wangbaiyuan131-code/test-repo#readme"
+  "homepage": "https://github.com/wangbaiyuan131-code/test-repo#readme",
+  "dependencies": {
+    "chalk": "^4.1.2"
+  }
 }
